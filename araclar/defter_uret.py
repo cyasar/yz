@@ -3,17 +3,27 @@
 Kullanım (kod/ klasöründen):
     python araclar/defter_uret.py bolum05_optimizasyon
 
-Betiklerdeki "# %%" satırları hücre sınırıdır. Klasörde ortak.py varsa, defterin başına
-"%%writefile ortak.py" hücresi olarak eklenir; böylece defter Google Colab'da tek başına çalışır.
+Betiklerdeki "# %%" satırları hücre sınırıdır. Klasördeki yardımcı modüller (ortak.py, otodiff.py)
+"%%writefile" hücresi olarak, veri/ dosyaları ise GitHub'dan indirme hücresiyle eklenir. Yerel
+şekil yolları çalışılan klasöre çevrilir. Böylece defter Google Colab'da tek başına çalışır.
 Sonuç: <klasör>/<klasör>.ipynb  (ör. bolum05_optimizasyon/bolum05_optimizasyon.ipynb)
 """
 import ast
+import re
 import json
 import sys
 from pathlib import Path
 
 DEPO = "cyasar/yz"
 DAL = "main"
+
+
+def deftere_uyarla(kod):
+    """Yerel klasör yollarını ve ekransız çizim ayarını defter (Colab) için değiştirir."""
+    kod = re.sub(r'Path\(__file__\)\.resolve\(\)\.parents\[2\] / "kitap" / "sekiller"', 'Path(".")', kod)
+    kod = kod.replace("Path(__file__).resolve().parent", 'Path(".")')
+    kod = kod.replace('matplotlib.use("Agg")', 'pass  # matplotlib.use("Agg") defterde kapalı: şekiller ekranda gösterilir')
+    return kod
 
 
 def hucre(tur, metin):
@@ -31,7 +41,8 @@ def betik_hucreleri(yol):
     govde = kaynak
     if belge and isinstance(agac.body[0], ast.Expr):
         govde = "\n".join(kaynak.splitlines()[agac.body[0].end_lineno:])
-    hucreler = [hucre("markdown", f"## `{yol.name}`\n\n" + belge.replace("\n", "  \n"))]
+    govde = deftere_uyarla(govde)
+    hucreler =[hucre("markdown", f"## `{yol.name}`\n\n" + belge.replace("\n", "  \n"))]
     parca = []
     for satir in govde.splitlines():
         if satir.startswith("# %%"):
@@ -53,9 +64,19 @@ def main(klasor_adi):
                       f"[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)]({colab})\n\n"
                       "Bu defter, bölümdeki bütün örnek problemlerin Python çözümlerini içerir. "
                       "Hücreleri sırayla çalıştırın. Kodlar MIT lisanslıdır.")]
-    ortak = klasor / "ortak.py"
-    if ortak.exists():
-        hucreler.append(hucre("code", "%%writefile ortak.py\n" + ortak.read_text(encoding="utf-8")))
+    for yardimci in sorted(klasor.glob("*.py")):          # ortak.py, otodiff.py gibi yardımcı modüller
+        if yardimci.name[:2].isdigit() or yardimci.name.endswith("_hazirla.py"):
+            continue
+        hucreler.append(hucre("code", f"%%writefile {yardimci.name}\n"
+                              + deftere_uyarla(yardimci.read_text(encoding="utf-8"))))
+    if (klasor / "veri").exists():                         # veri dosyalarını GitHub'dan indir
+        for veri in sorted((klasor / "veri").glob("*")):
+            ham = f"https://raw.githubusercontent.com/{DEPO}/{DAL}/{klasor_adi}/veri/{veri.name}"
+            hucreler.append(hucre("code", "# Veri dosyasını GitHub'dan indir (Colab için)\n"
+                                  "import os, urllib.request\n"
+                                  "os.makedirs('veri', exist_ok=True)\n"
+                                  f"if not os.path.exists('veri/{veri.name}'):\n"
+                                  f"    urllib.request.urlretrieve('{ham}', 'veri/{veri.name}')"))
     for yol in sorted(klasor.glob("[0-9][0-9]_*.py")):
         hucreler.extend(betik_hucreleri(yol))
     defter = {"cells": hucreler,

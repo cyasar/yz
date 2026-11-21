@@ -23,6 +23,7 @@ for ax, n in zip(eksen, (1, 2, 10, 30)):
 fig.tight_layout(); fig.savefig(SEKIL / "sekil_4_3_merkezi_limit.png", dpi=200)
 
 # Örnek 4.7: Monte Carlo ile π
+rng = np.random.default_rng(42)   # kitaptaki tablo bu tohumla üretildi
 for n in (100, 10_000, 1_000_000):
     x, y = rng.random(n), rng.random(n)
     tahmin = 4 * np.mean(x * x + y * y <= 1)

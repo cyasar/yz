@@ -34,8 +34,16 @@ Diğer bölümler yazıldıkça eklenecektir.
 
 ## Google Colab ile çalıştırma
 
-Kurulum yapmadan tarayıcıda çalıştırmak için bölüm defterlerini Colab'da açın, örneğin:
-<https://colab.research.google.com/github/cyasar/yz/blob/main/bolum05_optimizasyon/bolum05_optimizasyon.ipynb>
+Kurulum yapmadan tarayıcıda çalıştırmak için bölüm defterini Colab'da açın:
+
+| Bölüm | Defter |
+|---|---|
+| 1. Yapay Zekâ, Makine Öğrenmesi ve Matematik | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum01_giris/bolum01_giris.ipynb) |
+| 2. Lineer Cebir | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum02_lineer_cebir/bolum02_lineer_cebir.ipynb) |
+| 3. Kalkülüs ve Otomatik Türev | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum03_kalkulus/bolum03_kalkulus.ipynb) |
+| 4. Olasılık, İstatistik ve Bilgi Kuramı | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum04_olasilik/bolum04_olasilik.ipynb) |
+| 5. Optimizasyon | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum05_optimizasyon/bolum05_optimizasyon.ipynb) |
+| 7. Doğrusal Regresyon ve Düzenlileştirme | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum07_regresyon/bolum07_regresyon.ipynb) |
 
 Defterler betiklerden otomatik üretilir (`# %%` satırları hücre sınırıdır):
 

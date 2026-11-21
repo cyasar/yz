@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 try:
     _KITAP = Path(__file__).resolve().parents[2] / "kitap" / "sekiller"
     SEKIL_DIZINI = _KITAP if _KITAP.exists() else Path.cwd()
-except NameError:  # Defterde __file__ tanımlı değildir
+except (NameError, IndexError):  # Defterde __file__ yok; Colab'da /content kısa bir yol
     SEKIL_DIZINI = Path.cwd()
 
 
