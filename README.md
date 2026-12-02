@@ -31,6 +31,7 @@ python 01_basit_regresyon.py
 | `bolum06_degerlendirme/` | 6. Öğrenme Kuramı ve Model Değerlendirme | Ezberci/kuralcı, yanlılık–varyans ve öğrenme eğrileri, Hoeffding ve VC boyutu, veri sızıntısı, çapraz doğrulama, sınıflandırma ölçütleri, ROC/AUC ve maliyete göre eşik, kalibrasyon, McNemar ve bootstrap, meme kanseri uygulaması, çifte iniş |
 | `bolum07_regresyon/` | 7. Doğrusal Regresyon ve Düzenlileştirme | Basit ve çoklu regresyon, QR/SVD, gradyan inişi, polinom regresyon ve aşırı öğrenme, Ridge/Lasso (sıfırdan koordinat inişi), Diyabet uygulaması |
 | `bolum08_siniflandirma/` | 8. Sınıflandırma | Algılayıcı ve XOR, lojistik regresyon (gradyan inişi ve Newton), softmax, Naive Bayes, LDA, k-NN ve boyut laneti, SVM (sert/yumuşak pay), çekirdek hilesi, el yazısı rakam uygulaması |
+| `bolum09_agaclar/` | 9. Karar Ağaçları ve Topluluk Yöntemleri | Bilgi kazancı ve Gini, regresyon ağacı, budama, torbalama, rastgele orman, özellik önemi, AdaBoost, gradyan artırma, uygulama |
 
 Diğer bölümler yazıldıkça eklenecektir.
 
@@ -48,6 +49,7 @@ Kurulum yapmadan tarayıcıda çalıştırmak için bölüm defterini Colab'da a
 | 6. Öğrenme Kuramı ve Model Değerlendirme | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum06_degerlendirme/bolum06_degerlendirme.ipynb) |
 | 7. Doğrusal Regresyon ve Düzenlileştirme | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum07_regresyon/bolum07_regresyon.ipynb) |
 | 8. Sınıflandırma | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum08_siniflandirma/bolum08_siniflandirma.ipynb) |
+| 9. Karar Ağaçları ve Topluluk Yöntemleri | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum09_agaclar/bolum09_agaclar.ipynb) |
 
 Defterler betiklerden otomatik üretilir (`# %%` satırları hücre sınırıdır):
 
