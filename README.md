@@ -28,7 +28,9 @@ python 01_basit_regresyon.py
 | `bolum03_kalkulus/` | 3. Kalkülüs ve Otomatik Türev | Sayısal türev, aktivasyon türevleri, gradyan/Jacobian/Hessian, elle nöron türevi, sıfırdan otomatik türev kütüphanesi (`otodiff.py`), XOR uygulaması, PyTorch karşılıkları |
 | `bolum04_olasilik/` | 4. Olasılık, İstatistik ve Bilgi Kuramı | Koşullu olasılık ve Bayes (simülasyonla), dağılımlar, kovaryans, merkezî limit ve Monte Carlo, MLE/MAP, entropi/çapraz entropi/KL/karşılıklı bilgi, karakter düzeyinde n-gram dil modeli |
 | `bolum05_optimizasyon/` | 5. Optimizasyon | Scooter fiyatı, dışbükeylik testi, dar vadide GD, akıllı saat verisiyle SGD, momentum/Nesterov, sıfırdan Adam ve AdamW (PyTorch doğrulamalı), ısınma+kosinüs/WSD takvimi, gradyan kırpma, Lagrange ile hesaplama bütçesi, KKT, Rosenbrock yarışı, modern eğitim döngüsü, Muon (Newton–Schulz). Colab defteri: `bolum05_optimizasyon.ipynb` |
+| `bolum06_degerlendirme/` | 6. Öğrenme Kuramı ve Model Değerlendirme | Ezberci/kuralcı, yanlılık–varyans ve öğrenme eğrileri, Hoeffding ve VC boyutu, veri sızıntısı, çapraz doğrulama, sınıflandırma ölçütleri, ROC/AUC ve maliyete göre eşik, kalibrasyon, McNemar ve bootstrap, meme kanseri uygulaması, çifte iniş |
 | `bolum07_regresyon/` | 7. Doğrusal Regresyon ve Düzenlileştirme | Basit ve çoklu regresyon, QR/SVD, gradyan inişi, polinom regresyon ve aşırı öğrenme, Ridge/Lasso (sıfırdan koordinat inişi), Diyabet uygulaması |
+| `bolum08_siniflandirma/` | 8. Sınıflandırma | Algılayıcı ve XOR, lojistik regresyon (gradyan inişi ve Newton), softmax, Naive Bayes, LDA, k-NN ve boyut laneti, SVM (sert/yumuşak pay), çekirdek hilesi, el yazısı rakam uygulaması |
 
 Diğer bölümler yazıldıkça eklenecektir.
 
@@ -43,7 +45,9 @@ Kurulum yapmadan tarayıcıda çalıştırmak için bölüm defterini Colab'da a
 | 3. Kalkülüs ve Otomatik Türev | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum03_kalkulus/bolum03_kalkulus.ipynb) |
 | 4. Olasılık, İstatistik ve Bilgi Kuramı | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum04_olasilik/bolum04_olasilik.ipynb) |
 | 5. Optimizasyon | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum05_optimizasyon/bolum05_optimizasyon.ipynb) |
+| 6. Öğrenme Kuramı ve Model Değerlendirme | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum06_degerlendirme/bolum06_degerlendirme.ipynb) |
 | 7. Doğrusal Regresyon ve Düzenlileştirme | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum07_regresyon/bolum07_regresyon.ipynb) |
+| 8. Sınıflandırma | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum08_siniflandirma/bolum08_siniflandirma.ipynb) |
 
 Defterler betiklerden otomatik üretilir (`# %%` satırları hücre sınırıdır):
 
