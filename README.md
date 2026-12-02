@@ -37,6 +37,7 @@ python 01_basit_regresyon.py
 | `bolum12_transformer/` | 12. Transformer ve Büyük Dil Modelleri | dikkat, konum, BPE, ölçekleme, LoRA, tercih ödülü ve DPO, RAG, küçük dil modeli uygulaması |
 | `bolum13_uretici/` | 13. Kendi Kendine Öğrenme ve Üretici Modeller | kontrastif ve maskeli öğrenme, VAE, GAN, akış, difüzyon, dört model karşılaştırması |
 | `bolum14_pekistirmeli/` | 14. Pekiştirmeli Öğrenme ve Sorumlu Yapay Zekâ | MDP, Q-öğrenme, DQN, REINFORCE, PPO, Shapley, adalet, saldırı ve uyumlu tahmin, yakalama oyunu |
+| `ekler/` | Ek D | Bölüm 1 ve 7 alıştırmalarının sayısal denetimi |
 
 Diğer bölümler yazıldıkça eklenecektir.
 
