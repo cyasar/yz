@@ -34,6 +34,9 @@ python 01_basit_regresyon.py
 | `bolum09_agaclar/` | 9. Karar Ağaçları ve Topluluk Yöntemleri | Bilgi kazancı ve Gini, regresyon ağacı, budama, torbalama, rastgele orman, özellik önemi, AdaBoost, gradyan artırma, uygulama |
 | `bolum10_denetimsiz/` | 10. Denetimsiz Öğrenme | K-means(++), hiyerarşik, DBSCAN/HDBSCAN, GMM–EM, SOM, PCA, t-SNE, anomali tespiti, HMM, yarı denetimli öğrenme, uygulama |
 | `bolum11_derin_ogrenme/` | 11. Derin Öğrenme | XOR ve evrensel yaklaşım, geri yayılım, başlatma, artık bağlantı, evrişim, RNN/LSTM/GRU, Hopfield ağı, uygulama |
+| `bolum12_transformer/` | 12. Transformer ve Büyük Dil Modelleri | dikkat, konum, BPE, ölçekleme, LoRA, tercih ödülü ve DPO, RAG, küçük dil modeli uygulaması |
+| `bolum13_uretici/` | 13. Kendi Kendine Öğrenme ve Üretici Modeller | kontrastif ve maskeli öğrenme, VAE, GAN, akış, difüzyon, dört model karşılaştırması |
+| `bolum14_pekistirmeli/` | 14. Pekiştirmeli Öğrenme ve Sorumlu Yapay Zekâ | MDP, Q-öğrenme, DQN, REINFORCE, PPO, Shapley, adalet, saldırı ve uyumlu tahmin, yakalama oyunu |
 
 Diğer bölümler yazıldıkça eklenecektir.
 
@@ -54,6 +57,9 @@ Kurulum yapmadan tarayıcıda çalıştırmak için bölüm defterini Colab'da a
 | 9. Karar Ağaçları ve Topluluk Yöntemleri | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum09_agaclar/bolum09_agaclar.ipynb) |
 | 10. Denetimsiz Öğrenme | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum10_denetimsiz/bolum10_denetimsiz.ipynb) |
 | 11. Derin Öğrenme | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum11_derin_ogrenme/bolum11_derin_ogrenme.ipynb) |
+| 12. Transformer ve Büyük Dil Modelleri | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum12_transformer/bolum12_transformer.ipynb) |
+| 13. Kendi Kendine Öğrenme ve Üretici Modeller | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum13_uretici/bolum13_uretici.ipynb) |
+| 14. Pekiştirmeli Öğrenme ve Sorumlu Yapay Zekâ | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum14_pekistirmeli/bolum14_pekistirmeli.ipynb) |
 
 Defterler betiklerden otomatik üretilir (`# %%` satırları hücre sınırıdır):
 
