@@ -33,6 +33,7 @@ python 01_basit_regresyon.py
 | `bolum08_siniflandirma/` | 8. Sınıflandırma | Algılayıcı ve XOR, lojistik regresyon (gradyan inişi ve Newton), softmax, Naive Bayes, LDA, k-NN ve boyut laneti, SVM (sert/yumuşak pay), çekirdek hilesi, el yazısı rakam uygulaması |
 | `bolum09_agaclar/` | 9. Karar Ağaçları ve Topluluk Yöntemleri | Bilgi kazancı ve Gini, regresyon ağacı, budama, torbalama, rastgele orman, özellik önemi, AdaBoost, gradyan artırma, uygulama |
 | `bolum10_denetimsiz/` | 10. Denetimsiz Öğrenme | K-means(++), hiyerarşik, DBSCAN/HDBSCAN, GMM–EM, SOM, PCA, t-SNE, anomali tespiti, HMM, yarı denetimli öğrenme, uygulama |
+| `bolum11_derin_ogrenme/` | 11. Derin Öğrenme | XOR ve evrensel yaklaşım, geri yayılım, başlatma, artık bağlantı, evrişim, RNN/LSTM/GRU, Hopfield ağı, uygulama |
 
 Diğer bölümler yazıldıkça eklenecektir.
 
@@ -52,6 +53,7 @@ Kurulum yapmadan tarayıcıda çalıştırmak için bölüm defterini Colab'da a
 | 8. Sınıflandırma | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum08_siniflandirma/bolum08_siniflandirma.ipynb) |
 | 9. Karar Ağaçları ve Topluluk Yöntemleri | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum09_agaclar/bolum09_agaclar.ipynb) |
 | 10. Denetimsiz Öğrenme | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum10_denetimsiz/bolum10_denetimsiz.ipynb) |
+| 11. Derin Öğrenme | [![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cyasar/yz/blob/main/bolum11_derin_ogrenme/bolum11_derin_ogrenme.ipynb) |
 
 Defterler betiklerden otomatik üretilir (`# %%` satırları hücre sınırıdır):
 
