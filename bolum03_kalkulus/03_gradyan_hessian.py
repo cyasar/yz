@@ -1,4 +1,4 @@
-"""Örnek 3.3–3.5, Şekil 3.2 ve 3.3 — zincir kuralı, gradyan, Jacobian, Hessian, Taylor."""
+"""Örnek 3.3–3.5, Şekil 3.3 ve 3.4 — zincir kuralı, gradyan, Jacobian, Hessian, Taylor."""
 from pathlib import Path
 
 import matplotlib
@@ -53,7 +53,7 @@ H = np.diag([2.0, 6.0])
 p = np.array([2.0, 1.0]) - np.linalg.solve(H, g)
 print("Newton bir adım:", p)
 
-# Şekil 3.2: kontur ve gradyanlar
+# Şekil 3.3: kontur ve gradyanlar
 X, Y = np.meshgrid(np.linspace(-3, 3, 200), np.linspace(-2, 2, 200))
 fig, ax = plt.subplots(figsize=(6.5, 4.3))
 cs = ax.contour(X, Y, f(X, Y), levels=[0.5, 1, 2, 4, 7, 10, 14], colors="#4a6fa5", linewidths=1)
@@ -70,9 +70,9 @@ ax.plot([], [], color="#d62728", label="gradyan ∇f (en dik çıkış)")
 ax.plot([], [], color="#2ca02c", label="−∇f (en dik iniş)")
 ax.set_aspect("equal"); ax.set_xlabel("x"); ax.set_ylabel("y")
 ax.legend(fontsize=8, loc="lower right"); ax.set_xlim(-3, 3); ax.set_ylim(-2, 2)
-fig.tight_layout(); fig.savefig(SEKIL / "sekil_3_2_gradyan.png", dpi=200)
+fig.tight_layout(); fig.savefig(SEKIL / "sekil_3_3_gradyan.png", dpi=200)
 
-# Şekil 3.3: minimum, maksimum, eyer
+# Şekil 3.4: minimum, maksimum, eyer
 fig = plt.figure(figsize=(11, 3.4))
 X, Y = np.meshgrid(np.linspace(-2, 2, 50), np.linspace(-2, 2, 50))
 for i, (ad, Z) in enumerate([("Minimum: x² + y²", X**2 + Y**2),
@@ -82,4 +82,4 @@ for i, (ad, Z) in enumerate([("Minimum: x² + y²", X**2 + Y**2),
     ax.plot_surface(X, Y, Z, cmap="viridis", alpha=0.85, linewidth=0)
     ax.scatter([0], [0], [0], color="red", s=30)
     ax.set_title(ad, fontsize=10); ax.set_xticks([]); ax.set_yticks([]); ax.set_zticks([])
-fig.tight_layout(); fig.savefig(SEKIL / "sekil_3_3_kritik_noktalar.png", dpi=200)
+fig.tight_layout(); fig.savefig(SEKIL / "sekil_3_4_kritik_noktalar.png", dpi=200)

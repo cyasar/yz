@@ -1,4 +1,4 @@
-"""Örnek 3.2 ve Şekil 3.4 — aktivasyon fonksiyonları ve türevleri, kaybolan gradyan."""
+"""Örnek 3.2 ve Şekil 3.2 — aktivasyon fonksiyonları ve türevleri, kaybolan gradyan."""
 from pathlib import Path
 
 import matplotlib
@@ -31,4 +31,4 @@ for ax, (ad, f, df) in zip(eksen, [("Sigmoid", s, s * (1 - s)),
     ax.plot(z, df, color="#d62728", lw=2, ls="--", label="türevi")
     ax.set_title(ad); ax.grid(alpha=0.3); ax.legend(fontsize=9)
     ax.axhline(0, color="k", lw=0.5); ax.axvline(0, color="k", lw=0.5)
-fig.tight_layout(); fig.savefig(SEKIL / "sekil_3_4_aktivasyon.png", dpi=200)
+fig.tight_layout(); fig.savefig(SEKIL / "sekil_3_2_aktivasyon.png", dpi=200)
